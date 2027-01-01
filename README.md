@@ -2,6 +2,8 @@
 
 A lightweight [Omarchy](https://omarchy.org/) shell bar widget for managing **WireGuard** VPN connections through **NetworkManager (`nmcli`)** — no `sudo` needed when toggling tunnels.
 
+![omarchy-wireguard screenshot](assets/preview.png)
+
 ## Features
 
 - Native vector **WireGuard dragon logo** (`QtQuick.Shapes` `CurveRenderer`) that follows your active Omarchy theme
