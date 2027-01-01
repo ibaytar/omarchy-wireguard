@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "ibaytar.wireguard",
+  "name": "WireGuard",
+  "version": "1.0.0",
+  "author": "ibaytar",
+  "license": "MIT",
+  "description": "Toggle WireGuard VPN connections managed by NetworkManager from the Omarchy bar.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "WireGuard",
+    "description": "View status and toggle NetworkManager WireGuard tunnels.",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

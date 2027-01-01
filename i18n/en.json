@@ -1,0 +1,28 @@
+{
+  "title": "WireGuard",
+  "status.connected": "Connected",
+  "status.disconnected": "Disconnected",
+  "status.connecting": "Connecting…",
+  "status.disconnecting": "Disconnecting…",
+  "status.empty": "No tunnels",
+  "status.activeCount": {
+    "one": "%1 active",
+    "other": "%1 active"
+  },
+  "tooltip.connected": "WireGuard: %1 — left click for panel, right click to disconnect",
+  "tooltip.disconnected": "WireGuard: disconnected — left click for panel, right click to connect",
+  "tooltip.empty": "WireGuard: no profiles — click to see import command",
+  "tooltip.refresh": "Refresh",
+  "empty.heading": "No WireGuard profiles found",
+  "empty.body": "Import a .conf file into NetworkManager to toggle it here without sudo:",
+  "empty.copy": "Copy command",
+  "empty.copied": "Copied",
+  "row.active": "Connected",
+  "row.inactive": "Inactive",
+  "row.connecting": "Connecting…",
+  "row.disconnecting": "Disconnecting…",
+  "action.disconnectAll": "Disconnect all",
+  "action.refresh": "Refresh",
+  "error.nmcliFailed": "Failed to run nmcli.",
+  "error.toggleFailed": "Failed to toggle WireGuard tunnel."
+}

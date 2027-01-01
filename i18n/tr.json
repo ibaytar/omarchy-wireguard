@@ -1,0 +1,28 @@
+{
+  "title": "WireGuard",
+  "status.connected": "Bağlı",
+  "status.disconnected": "Bağlı değil",
+  "status.connecting": "Bağlanıyor…",
+  "status.disconnecting": "Kesiliyor…",
+  "status.empty": "Profil yok",
+  "status.activeCount": {
+    "one": "%1 aktif",
+    "other": "%1 aktif"
+  },
+  "tooltip.connected": "WireGuard: %1 — panel için sol tık, kesmek için sağ tık",
+  "tooltip.disconnected": "WireGuard: bağlı değil — panel için sol tık, bağlanmak için sağ tık",
+  "tooltip.empty": "WireGuard: profil yok — içe aktarma komutu için tıkla",
+  "tooltip.refresh": "Yenile",
+  "empty.heading": "WireGuard profili bulunamadı",
+  "empty.body": "Şifresiz açıp kapatmak için .conf dosyanı NetworkManager'a içe aktar:",
+  "empty.copy": "Komutu kopyala",
+  "empty.copied": "Kopyalandı",
+  "row.active": "Bağlı",
+  "row.inactive": "Pasif",
+  "row.connecting": "Bağlanıyor…",
+  "row.disconnecting": "Kesiliyor…",
+  "action.disconnectAll": "Tümünü kes",
+  "action.refresh": "Yenile",
+  "error.nmcliFailed": "nmcli çalıştırılamadı.",
+  "error.toggleFailed": "WireGuard bağlantısı değiştirilemedi."
+}
